@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.pytest_cache/
+
+# Sanal ortamlar
+venv/
+env/
+ENV/
+.venv/
+
+# PyInstaller çıktıları
+build/
+dist/
+*.spec
+*.exe
+
+# Yerel veri ve test PDF'leri (kişisel/hassas içerik olabilir)
+kayitlar.json
+*.pdf
+test_*.pdf
+ornek_*.pdf
+
+# Dışa aktarılan dosyalar
+*.xlsx
+*.csv
+
+# IDE / Editör
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Log dosyaları
+*.log

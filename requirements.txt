@@ -1,0 +1,20 @@
+# MAPEG PDF Reader — Gerekli Paketler
+# Kurulum: pip install -r requirements.txt
+
+# PDF metin/tablo ayrıştırma (zorunlu)
+pdfplumber>=0.10.0
+
+# Ek PDF render desteği (opsiyonel)
+pymupdf>=1.23.0
+
+# Excel (.xlsx) çıktı desteği
+openpyxl>=3.1.0
+
+# Logo / görsel desteği (opsiyonel — yoksa Tkinter native PhotoImage kullanılır)
+Pillow>=10.0.0
+
+# Sürükle-bırak desteği (opsiyonel)
+tkinterdnd2>=0.3.0
+
+# .exe paketleme (yalnızca dağıtım için, çalıştırmak için değil)
+pyinstaller>=6.0.0
